@@ -45,7 +45,7 @@ La plataforma se divide en componentes clave diseñados para maximizar la fluide
 * **Command Center (Dashboard):** El arsenal visual. Despliega **62 módulos** categorizados por vector de ataque (Metodología, OSINT, Cloud, Web, Mobile, C2, Acceso Inicial, Post-Explotación, Forense). Funciona como el punto de lanzamiento para cualquier operación.
 * **Workspaces por Engagement:** Cada target/cliente vive en su propio *engagement* aislado — sesiones de chat, hallazgos y contexto no se mezclan entre auditorías paralelas. Exportables/importables como JSON para backup o para moverlos a otra máquina.
 * **Terminal Multisesión + Vista Dividida:** Interfaz táctica aislada por herramienta, con historial persistente por engagement. La **Vista Dividida** permite trabajar 2-3 módulos en paralelo (ej. recon + privesc + Burp) en paneles independientes, cada uno con su propia IA sin bloquearse entre sí.
-* **Recursos & OSINT:** Panel de **83 enlaces curados** en 14 categorías — HackTricks, calculadoras CVSS, MITRE ATT&CK/OWASP, herramientas OSINT de personas/imágenes/infraestructura, write-ups de CTF, sandboxes de malware y más — cero dependencia de la IA, acceso directo.
+* **Recursos & OSINT:** Panel de **84 enlaces curados** en 14 categorías — HackTricks, calculadoras CVSS, MITRE ATT&CK/OWASP, herramientas OSINT de personas/imágenes/infraestructura, write-ups de CTF, sandboxes de malware y más — cero dependencia de la IA, acceso directo.
 * **Tablero de Hallazgos:** Kanban (Encontrado → Verificando → Reportado) para trackear hallazgos manualmente durante la auditoría, independiente del historial de chat. Un hallazgo "Reportado" se promueve directo a un reporte exportable sin volver a consultar a la IA.
 * **Búsqueda Global (Ctrl+K):** Indexa el contenido de todas las sesiones de todos los engagements y módulos — encuentra en qué conversación mencionaste un CVE o una IP específica en segundos.
 * **Panel OPSEC & System:** El centro de control de seguridad. Verifica el estado de conexión de ambos motores de IA, cambia el *Callsign* (Alias), activa el **cifrado opcional del almacenamiento local** (AES-256-GCM vía passphrase) y ejecuta el **Panic Button**, un borrado de emergencia que destruye los datos locales y la memoria de la IA.
@@ -73,7 +73,7 @@ La plataforma se divide en componentes clave diseñados para maximizar la fluide
 
 ### 5. Recursos & OSINT
 ![Panel de Recursos y OSINT](./assets/5_Recursos_OSINT.jpg)
-*83 enlaces curados en 14 categorías: HackTricks, calculadoras CVSS, MITRE ATT&CK/OWASP, OSINT y más — sin depender de la IA.*
+*84 enlaces curados en 14 categorías: HackTricks, calculadoras CVSS, MITRE ATT&CK/OWASP, OSINT y más — sin depender de la IA.*
 
 ### 6. Tablero de Hallazgos
 ![Tablero Kanban de Hallazgos](./assets/6_Tablero_Hallazgos.jpg)
@@ -93,7 +93,7 @@ La plataforma se divide en componentes clave diseñados para maximizar la fluide
 - **🪟 Vista Dividida:** Trabaja 2-3 módulos en paralelo con sesiones de IA independientes (el input de un panel nunca se bloquea por lo que responde otro).
 - **🔍 Búsqueda Global (Ctrl+K):** Encuentra en segundos en qué engagement/módulo mencionaste un CVE, IP o cualquier texto entre todo tu historial.
 - **📌 Tablero de Hallazgos:** Kanban Encontrado → Verificando → Reportado, con descripción/remediación editable por hallazgo. Se promueve directo a reporte sin volver a consultar a la IA.
-- **🔗 Recursos & OSINT:** 83 enlaces curados en 14 categorías (metodología, CVSS, MITRE/OWASP, CVE/exploits, OSINT de personas/imágenes/infraestructura, CTF practice, write-ups, malware sandbox, cloud/mobile/wireless tools) — acceso directo, cero dependencia de la IA.
+- **🔗 Recursos & OSINT:** 84 enlaces curados en 14 categorías (metodología, CVSS, MITRE/OWASP, CVE/exploits, OSINT de personas/imágenes/infraestructura, CTF practice, write-ups, malware sandbox, cloud/mobile/wireless tools) — acceso directo, cero dependencia de la IA.
 - **🔐 Cifrado Opt-in del Almacenamiento Local:** AES-256-GCM con clave derivada por PBKDF2 de una passphrase — protege sesiones, engagements y hallazgos guardados en el navegador para engagements bajo NDA.
 - **🔒 API Gateway Backend:** Las credenciales (`GEMINI_API_KEY`, Ollama) viven exclusivamente en un backend Express — **nunca** se inyectan en el bundle del navegador.
 - **🚨 OPSEC & Panic Button:** Panel de conectividad en tiempo real (Cloud/Local) y botón de borrado de emergencia de memoria (Wipe Data).
