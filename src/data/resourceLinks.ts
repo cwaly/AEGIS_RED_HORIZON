@@ -68,6 +68,7 @@ export const RESOURCE_LINKS: ResourceLink[] = [
   { name: 'Have I Been Pwned', url: 'https://haveibeenpwned.com/', description: 'Verifica si un correo o dominio aparece en brechas conocidas.', category: LinkCategory.OSINT_PEOPLE },
   { name: 'DeHashed', url: 'https://dehashed.com/', description: 'Búsqueda de credenciales filtradas por correo, usuario o dominio.', category: LinkCategory.OSINT_PEOPLE },
   { name: 'Epieos', url: 'https://epieos.com/', description: 'OSINT sobre un correo: cuentas asociadas, Google, redes sociales.', category: LinkCategory.OSINT_PEOPLE },
+  { name: 'UserSearch', url: 'https://usersearch.com/', description: 'Investigación de usuarios, correos y teléfonos con fuentes públicas y datos prémium en una plataforma. Algunas búsquedas de usuario no requieren cuenta; acceso completo con cuenta y datos prémium de pago.', category: LinkCategory.OSINT_PEOPLE },
   { name: 'Social Searcher', url: 'https://www.social-searcher.com/', description: 'Búsqueda y monitoreo de menciones en redes sociales en tiempo real.', category: LinkCategory.OSINT_PEOPLE },
   { name: 'IntelTechniques Tools', url: 'https://inteltechniques.com/tools/', description: 'Colección de herramientas OSINT de Michael Bazzell por categoría.', category: LinkCategory.OSINT_PEOPLE },
 
